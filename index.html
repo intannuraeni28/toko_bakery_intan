@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maison de Rosé | Coquette Bakery</title>
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Konfigurasi Warna Tailwind Kustom untuk Tema Coquette -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        coquette: {
+                            pink: '#FFC0CB',
+                            lightPink: '#FFF0F5',
+                            darkPink: '#DB7093',
+                            cream: '#FFFDD0',
+                            brown: '#4A3B32',
+                            softRed: '#E37383'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- CSS Lokal -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- FontAwesome untuk Ikon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="font-sans-coquette bg-coquette-lightPink text-coquette-brown selection:bg-coquette-pink selection:text-white">
+
+    <!-- HEADER / NAVBAR -->
+    <header class="sticky top-0 z-50 bg-white/80 backdrop-blur-md border-b border-coquette-pink/30 shadow-sm">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="font-serif-coquette text-2xl font-bold tracking-wider text-coquette-darkPink flex items-center gap-2">
+                <span>🎀</span> Maison de Rosé
+            </a>
+            
+            <nav class="hidden md:flex gap-8 text-sm font-medium">
+                <a href="#home" class="hover:text-coquette-darkPink transition">Beranda</a>
+                <a href="#about" class="hover:text-coquette-darkPink transition">Tentang Kami</a>
+                <a href="#menu" class="hover:text-coquette-darkPink transition">Menu Manis</a>
+                <a href="#contact" class="hover:text-coquette-darkPink transition">Kontak</a>
+            </nav>
+
+            <div class="flex items-center gap-4">
+                <a href="#menu" class="bg-coquette-pink hover:bg-coquette-darkPink text-white px-5 py-2 rounded-full text-sm font-medium shadow-md transition transform hover:scale-105">
+                    Pesan Sekarang
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="relative overflow-hidden py-20 md:py-32 bg-gradient-to-b from-coquette-lightPink via-white to-coquette-lightPink">
+        <div class="max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+            <div class="space-y-6 text-center md:text-left">
+                <span class="inline-block bg-coquette-pink/30 text-coquette-darkPink text-xs font-semibold px-3 py-1 rounded-full uppercase tracking-widest">
+                    ✨ Sweet & Delicate Pastries
+                </span>
+                <h1 class="font-serif-coquette text-4xl md:text-6xl font-bold leading-tight text-coquette-brown">
+                    Kue Cantik untuk <span class="italic text-coquette-darkPink">Momen Indahmu</span> 🩰
+                </h1>
+                <p class="text-gray-600 text-sm md:text-base leading-relaxed">
+                    Nikmati kelembutan setiap gigitan kue bernuansa coquette yang dibuat dengan cinta, bahan premium, dan sentuhan estetika yang memanjakan mata.
+                </p>
+                <div class="flex flex-col sm:flex-row justify-center md:justify-start gap-4 pt-4">
+                    <a href="#menu" class="bg-coquette-darkPink hover:bg-coquette-softRed text-white px-8 py-3 rounded-full font-medium shadow-lg transition text-center">
+                        Jelajahi Menu
+                    </a>
+                    <a href="#about" class="border border-coquette-pink hover:bg-coquette-pink/10 text-coquette-brown px-8 py-3 rounded-full font-medium transition text-center">
+                        Cerita Kami
+                    </a>
+                </div>
+            </div>
+            
+            <div class="relative flex justify-center">
+                <div class="w-72 h-72 md:w-96 md:h-96 rounded-full bg-coquette-pink/20 absolute -z-10 blur-2xl"></div>
+                <!-- Ilustrasi / Gambar Placeholder Estetik -->
+                <div class="w-full max-w-sm rounded-3xl overflow-hidden shadow-2xl border-4 border-white bg-white p-3 transform rotate-2 hover:rotate-0 transition duration-500">
+                    <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&q=80&w=600" alt="Coquette Bakery Cake" class="rounded-2xl object-cover w-full h-80">
+                    <div class="p-4 text-center">
+                        <p class="font-serif-coquette font-bold text-lg text-coquette-darkPink">Strawberry Ribbon Cake</p>
+                        <p class="text-xs text-gray-500">Signature Coquette Edition</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-6 text-center space-y-6">
+            <h2 class="font-serif-coquette text-3xl md:text-4xl font-bold text-coquette-brown">
+                Dibuat dengan Kelembutan & Estetika 🍰
+            </h2>
+            <div class="w-16 h-1 bg-coquette-pink mx-auto rounded-full"></div>
+            <p class="text-gray-600 leading-relaxed text-sm md:text-base">
+                Maison de Rosé lahir dari kecintaan pada hal-hal manis yang anggun. Kami percaya bahwa kue bukan hanya soal rasa di lidah, tetapi juga karya seni yang membawa kebahagiaan visual. Setiap pita krim dan taburan mutująca gula dirancang khusus untuk menghadirkan nuansa mimpi dan keanggunan.
+            </p>
+        </div>
+    </section>
+
+    <!-- MENU SECTION -->
+    <section id="menu" class="py-20 bg-coquette-lightPink/50">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center space-y-3 mb-14">
+                <span class="text-coquette-darkPink text-xs font-bold uppercase tracking-widest">Our Selection</span>
+                <h2 class="font-serif-coquette text-3xl md:text-4xl font-bold text-coquette-brown">Menu Unggulan Kami</h2>
+                <p class="text-gray-500 text-sm">Pilihan kue danpastry terbaik dengan sentuhan gaya coquette.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Menu Item 1 -->
+                <div class="bg-white rounded-3xl p-4 shadow-md border border-coquette-pink/30 hover:shadow-xl transition group">
+                    <div class="overflow-hidden rounded-2xl mb-4">
+                        <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&q=80&w=500" alt="Chiffon Cake" class="w-full h-60 object-cover group-hover:scale-105 transition duration-500">
+                    </div>
+                    <div class="space-y-2 px-2 pb-2">
+                        <div class="flex justify-between items-center">
+                            <h3 class="font-serif-coquette font-bold text-lg text-coquette-brown">Rose Chiffon Cake</h3>
+                            <span class="text-coquette-darkPink font-semibold text-sm">Rp 185.000</span>
+                        </div>
+                        <p class="text-gray-500 text-xs leading-relaxed">Kue sifon lembut dengan aroma mawar alami dan krim stroberi segar.</p>
+                    </div>
+                </div>
+
+                <!-- Menu Item 2 -->
+                <div class="bg-white rounded-3xl p-4 shadow-md border border-coquette-pink/30 hover:shadow-xl transition group">
+                    <div class="overflow-hidden rounded-2xl mb-4">
+                        <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&q=80&w=500" alt="Macarons" class="w-full h-60 object-cover group-hover:scale-105 transition duration-500">
+                    </div>
+                    <div class="space-y-2 px-2 pb-2">
+                        <div class="flex justify-between items-center">
+                            <h3 class="font-serif-coquette font-bold text-lg text-coquette-brown">Pastel Macaron Box</h3>
+                            <span class="text-coquette-darkPink font-semibold text-sm">Rp 95.000</span>
+                        </div>
+                        <p class="text-gray-500 text-xs leading-relaxed">Kotak berisi 6 macaron warna pastel dengan varian rasa vanila, raspberry, dan Earl Grey.</p>
+                    </div>
+                </div>
+
+                <!-- Menu Item 3 -->
+                <div class="bg-white rounded-3xl p-4 shadow-md border border-coquette-pink/30 hover:shadow-xl transition group">
+                    <div class="overflow-hidden rounded-2xl mb-4">
+                        <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&q=80&w=500" alt="Strawberry Tartlet" class="w-full h-60 object-cover group-hover:scale-105 transition duration-500">
+                    </div>
+                    <div class="space-y-2 px-2 pb-2">
+                        <div class="flex justify-between items-center">
+                            <h3 class="font-serif-coquette font-bold text-lg text-coquette-brown">Berry Ribbon Tartlet</h3>
+                            <span class="text-coquette-darkPink font-semibold text-sm">Rp 45.000</span>
+                        </div>
+                        <p class="text-gray-500 text-xs leading-relaxed">Tart renyah dengan krim vanila custard custard dan tumpukan buah beri segar.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-6 text-center space-y-6">
+            <h2 class="font-serif-coquette text-3xl font-bold text-coquette-brown">Pesan Kue Impianmu 💌</h2>
+            <p class="text-gray-600 text-sm max-w-lg mx-auto">Ingin memesan kue custom untuk ulang tahun, acara spesial, atau sekadar hadiah manis? Hubungi kami melalui WhatsApp atau kunjungi toko kami.</p>
+            <div class="pt-4">
+                <a href="https://wa.me/" target="_blank" class="inline-flex items-center gap-2 bg-emerald-500 hover:bg-emerald-600 text-white px-8 py-3 rounded-full font-medium shadow-lg transition">
+                    <i class="fa-brands fa-whatsapp text-lg"></i> Hubungi via WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-coquette-lightPink border-t border-coquette-pink/30 py-8 text-center text-xs text-gray-500">
+        <p>&copy; 2026 Maison de Rosé Bakery. Crafted with ribbons & love 🎀</p>
+    </footer>
+
+</body>
+</html>
